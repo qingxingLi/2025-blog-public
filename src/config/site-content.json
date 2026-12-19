@@ -1,15 +1,15 @@
 {
 	"meta": {
-		"title": "Panvo 的博客",
-		"description": "AI 干活不抢鼠标。Panvo 与 FlashFind 闪寻的个人博客。",
-		"username": "Panvo"
+		"title": "QingXing-个人博客站",
+		"description": "记录互联网折腾生活",
+		"username": "QingXing"
 	},
 	"theme": {
-		"colorBrand": "#2fcbe7",
-		"colorBrandSecondary": "#eec25e",
-		"colorPrimary": "#5B423F",
+		"colorBrand": "#1d4ed8",
+		"colorPrimary": "#1e3a8a",
 		"colorSecondary": "#8b7667",
-		"colorBg": "#d4e8f3",
+		"colorBrandSecondary": "#eec25e",
+		"colorBg": "#dbeafe",
 		"colorBorder": "#ffffff",
 		"colorCard": "#ffffff99",
 		"colorArticle": "#ffffffcc"
@@ -37,7 +37,7 @@
 			"url": "/images/art/bamboo-ink.jpg"
 		}
 	],
-	"currentArtImageId": "1c7b726fe720679b",
+	"currentArtImageId": "bamboo-ink",
 	"backgroundImages": [
 		{
 			"id": "",
@@ -59,7 +59,7 @@
 	"isCachePem": false,
 	"hideEditButton": false,
 	"enableCategories": true,
-	"themeId": "glass-sky",
+	"themeId": "bamboo-ink",
 	"avatarVersion": 1797082624362,
 	"beian": {
 		"text": "",
