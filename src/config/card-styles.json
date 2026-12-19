@@ -1,18 +1,18 @@
 {
 	"artCard": {
-		"width": 360,
-		"height": 200,
+		"width": 1052,
+		"height": 183,
 		"order": 3,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -372,
+		"offsetY": -324,
 		"enabled": true
 	},
 	"hiCard": {
 		"width": 360,
 		"height": 288,
 		"order": 1,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -364,
+		"offsetY": -134,
 		"enabled": true
 	},
 	"clockCard": {
@@ -20,16 +20,16 @@
 		"height": 132,
 		"offset": 92,
 		"order": 4,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": 440,
+		"offsetY": -322,
 		"enabled": true
 	},
 	"calendarCard": {
 		"width": 350,
 		"height": 286,
 		"order": 5,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -1,
+		"offsetY": -133,
 		"enabled": true
 	},
 	"musicCard": {
@@ -37,16 +37,16 @@
 		"height": 66,
 		"offset": 120,
 		"order": 6,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -691,
+		"offsetY": 274,
 		"enabled": true
 	},
 	"socialButtons": {
-		"width": 315,
-		"height": 48,
+		"width": 133,
+		"height": 50,
 		"order": 6,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": 543,
+		"offsetY": -129,
 		"enabled": true
 	},
 	"shareCard": {
@@ -58,27 +58,27 @@
 		"enabled": true
 	},
 	"articleCard": {
-		"width": 266,
-		"height": 160,
+		"width": 305,
+		"height": 152,
 		"order": 8,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -697,
+		"offsetY": 116,
 		"enabled": true
 	},
 	"writeButtons": {
 		"height": 42,
 		"width": 180,
 		"order": 8,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": 361,
+		"offsetY": -127,
 		"enabled": true
 	},
 	"navCard": {
-		"width": 280,
-		"height": 434,
+		"width": 313,
+		"height": 437,
 		"order": 2,
-		"offsetX": null,
-		"offsetY": null,
+		"offsetX": -700,
+		"offsetY": -327,
 		"enabled": true
 	},
 	"likePosition": {
