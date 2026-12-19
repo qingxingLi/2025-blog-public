@@ -5,11 +5,11 @@
 		"username": "QxingXing"
 	},
 	"theme": {
-		"colorBrand": "#1d4ed8",
-		"colorPrimary": "#1e3a8a",
-		"colorSecondary": "#8b7667",
+		"colorBrand": "#2fcbe7",
 		"colorBrandSecondary": "#eec25e",
-		"colorBg": "#dbeafe",
+		"colorPrimary": "#5B423F",
+		"colorSecondary": "#8b7667",
+		"colorBg": "#d4e8f3",
 		"colorBorder": "#ffffff",
 		"colorCard": "#ffffff99",
 		"colorArticle": "#ffffffcc"
@@ -37,7 +37,7 @@
 			"url": "/images/art/bamboo-ink.jpg"
 		}
 	],
-	"currentArtImageId": "bamboo-ink",
+	"currentArtImageId": "1c7b726fe720679b",
 	"backgroundImages": [
 		{
 			"id": "",
@@ -59,7 +59,7 @@
 	"isCachePem": false,
 	"hideEditButton": false,
 	"enableCategories": true,
-	"themeId": "bamboo-ink",
+	"themeId": "glass-sky",
 	"avatarVersion": 1797082624362,
 	"beian": {
 		"text": "",
