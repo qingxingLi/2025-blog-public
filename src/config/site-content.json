@@ -1,15 +1,15 @@
 {
 	"meta": {
-		"title": "YYsuni",
-		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Suni"
+		"title": "Panvo 的博客",
+		"description": "AI 干活不抢鼠标。Panvo 与 FlashFind 闪寻的个人博客。",
+		"username": "Panvo"
 	},
 	"theme": {
-		"colorBrand": "#2fcbe7",
-		"colorPrimary": "#5B423F",
+		"colorBrand": "#1d4ed8",
+		"colorPrimary": "#1e3a8a",
 		"colorSecondary": "#8b7667",
 		"colorBrandSecondary": "#eec25e",
-		"colorBg": "#d4e8f3",
+		"colorBg": "#dbeafe",
 		"colorBorder": "#ffffff",
 		"colorCard": "#ffffff99",
 		"colorArticle": "#ffffffcc"
@@ -49,22 +49,8 @@
 		{
 			"id": "github",
 			"type": "github",
-			"value": "https://github.com/yysuni",
+			"value": "https://github.com/qingxingLi",
 			"label": "Github",
-			"order": 3
-		},
-		{
-			"id": "juejin",
-			"type": "juejin",
-			"value": "https://juejin.cn/user/2427311675422382",
-			"label": "稀土掘金",
-			"order": 2
-		},
-		{
-			"id": "email",
-			"type": "email",
-			"value": "yysuni1001@gmail.com",
-			"label": "",
 			"order": 1
 		}
 	],
